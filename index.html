@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>My Daily Tasks</h1>
+    </header>
+    <form id="tasks-form">
+        <label>Task</label>
+        <input type="text" id="taskinput" placeholder="Add your task here"><br>
+        <label>Due Date</label>
+        <input type="date" id="dueinput"><br>
+        <label>Priority</label>
+        <select id="priorityinput">
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+        </select><br>
+        <button type="submit" id="addtask">Add Task</button>
+    </form>
+    <div id="viewtasks">
+        <button id="viewtasksbtn">View All Tasks</button>
+        <button id="activetasksbtn">View Active Tasks</button>
+        <button id="completedtasksbtn">View Completed Tasks</button>
+    </div>
+    <div id="tasks-list">
+        <div class="hightasks-container">
+            <div class="tasks-heading"><input type="checkbox">
+                <h2>Complete Project Proposal</h2>
+            </div>
+            <p>Priority: High</p>
+            <p>Due Date: 2027-02-30</p>
+            <button>Edit</button>
+            <button>Delete</button>
+        </div>
+        <div class="hightasks-container">
+            <div class="tasks-heading"><input type="checkbox">
+                <h2>Cooking</h2>
+            </div>
+            <p>Priority: High</p>
+            <p>Due Date: 2027-01-01</p>
+            <button>Edit</button>
+            <button>Delete</button>
+        </div>
+        <div class="lowtasks-container">
+            <div class="tasks-heading"><input type="checkbox">
+                <h2>Shopping</h2>
+            </div>
+            <p>Priority: Low</p>
+            <p>Due Date: 2027-01-05</p>
+            <button>Edit</button>
+            <button>Delete</button>
+        </div>
+        <div class="mediumtasks-container">
+            <div class="tasks-heading"><input type="checkbox">
+                <h2>Assignment</h2>
+            </div>
+            <p>Priority: Medium</p>
+            <p>Due Date: 2027-01-10</p>
+            <button>Edit</button>
+            <button>Delete</button>
+        </div>
+        <div class="mediumtasks-container">
+            <div class="tasks-heading"><input type="checkbox">
+                <h2>Reel Editing</h2>
+            </div>
+            <p>Priority: Medium</p>
+            <p>Due Date: 2027-01-03</p>
+            <button>Edit</button>
+            <button>Delete</button>
+        </div>
+    </div>
+
+</body>
+
+</body>
+
+</html>
